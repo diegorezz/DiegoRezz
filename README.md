@@ -2,34 +2,26 @@
 
 **Suporte de TI | Redes | Infraestrutura**
 
-Foco em diagnosticar, resolver e documentar, com atendimento claro e organizado.
+Técnico de Suporte Júnior em Camaçari-BA, cursando Análise e Desenvolvimento de Sistemas. Foco em diagnosticar, resolver e documentar, com atendimento claro e organizado.
 
-## 🔧 Sobre mim
+## 🛠️ Conhecimentos
 
-- 💼 Atuo como **Técnico de Suporte Júnior**, com experiência em suporte de redes e infraestrutura
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
-- 🎯 Foco: **Analista de Suporte e Infraestrutura de TI**
-- 📍 Brasil
-
-## 🛠️ Tecnologias e áreas de estudo
-
-- **Suporte:** atendimento de chamados (N1), troubleshooting, documentação
-- **Redes:** fundamentos de redes, endereçamento, infraestrutura
-- **Sistemas:** Windows e Linux
-- **Web:** HTML, CSS e JavaScript
-- **Automação:** Bash (em estudo)
-- **IA aplicada:** NotebookLM e engenharia de prompt
-- **Projetos Pessoais**
+- **Suporte:** atendimento N1 (presencial, remoto e telefone), diagnóstico de hardware e software, service desk
+- **Redes:** fundamentos, switches, racks, Wi-Fi, cabeamento e fibra
+- **Sistemas:** Windows; Linux (em estudo)
+- **Web:** HTML e CSS básicos; JavaScript em projetos com apoio de IA
+- **Automação e nuvem:** GitHub Actions, Supabase, Netlify; Bash (em estudo)
 
 ## 📂 Projetos em destaque
 
-| Projeto | Descrição |
+| Projeto | O que mostra |
 |---|---|
-| [dev-oraculo-tarot-app](https://github.com/diegorezz/dev-oraculo-tarot-app) | App web responsivo com tiragem interativa, ritual diário e gestor de tarefas. HTML, CSS e JavaScript. [Ver demo](https://diegorezz.github.io/dev-oraculo-tarot-app/) |
-| [guia-de-estudos-jovem-investidor](https://github.com/diegorezz/guia-de-estudos-jovem-investidor) | Guia para investidores iniciantes criado com GenAI (NotebookLM) |
-| [App-imutavel-studio-completo](https://github.com/diegorezz/App-imutavel-studio-completo) | Studio App de criação de vídeos sobre Autoconhecimento e Consciência através de um Agente IA especializado. |
+| [Oráculo Iniciático](https://github.com/diegorezz/oraculo-iniciatico) | Produto real publicado: app web, nuvem, deploy e correção de falhas |
+| [SupabasePing](https://github.com/diegorezz/SupabasePing) | Automação agendada com GitHub Actions |
+| [Guia do Jovem Investidor](https://github.com/diegorezz/guia-de-estudos-jovem-investidor) | Estudo guiado com IA generativa (NotebookLM) |
+| [IMUTÁVEL Studio](https://github.com/diegorezz/App-imutavel-studio-completo) | Aplicação de criação de vídeos com IA |
 
 ## 📫 Contato
 
-- LinkedIn: linkedin.com/in/hudson-silva-08501b410
-- E-mail: hs.rezz@hotmail.com
+- [LinkedIn](https://www.linkedin.com/in/hudson-silva-08501b410)
+- hs.rezz@hotmail.com
