@@ -17,6 +17,7 @@ Técnico de Suporte Júnior em Camaçari-BA, cursando Análise e Desenvolvimento
 | Projeto | O que mostra |
 |---|---|
 | [Oráculo Iniciático](https://github.com/diegorezz/oraculo-iniciatico) | Produto real publicado: app web, nuvem, deploy e correção de falhas |
+| [Bancada](https://github.com/diegorezz/bancada-vitrine) | Plataforma de estudos de TI publicada, com laboratório no navegador e agente de IA |
 | [SupabasePing](https://github.com/diegorezz/SupabasePing) | Automação agendada com GitHub Actions |
 | [Guia do Jovem Investidor](https://github.com/diegorezz/guia-de-estudos-jovem-investidor) | Estudo guiado com IA generativa (NotebookLM) |
 | [IMUTÁVEL Studio](https://github.com/diegorezz/App-imutavel-studio-completo) | Aplicação de criação de vídeos com IA |
