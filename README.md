@@ -2,7 +2,7 @@
 
 **Suporte de TI | Redes | Infraestrutura**
 
-Técnico de Suporte Júnior em Camaçari-BA, cursando Análise e Desenvolvimento de Sistemas. Foco em diagnosticar, resolver e documentar, com atendimento claro e organizado.
+Técnico de Suporte Júnior, cursando Análise e Desenvolvimento de Sistemas. Foco em diagnosticar, resolver e documentar, com atendimento claro e organizado.
 
 ## 🛠️ Conhecimentos
 
