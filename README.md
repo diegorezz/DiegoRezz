@@ -13,14 +13,11 @@ Técnico de Suporte Júnior, cursando Análise e Desenvolvimento de Sistemas. Fo
 - **Automação e nuvem:** GitHub Actions, Supabase, Netlify; Bash (em estudo)
 - **Lógica de programação:** algoritmos e lógica (curso)
 - **Ferramentas:** Excel, Word e PowerPoint (intermediário); IA generativa (intermediário)
-- **Elétrica e automação industrial:** manutenção eletroeletrônica, painéis e comandos, inversores e soft-starters
-- **Idiomas:** português (nativo), inglês (intermediário), espanhol (básico)
 
 ## 🎓 Formação
 
 - Tecnólogo em Análise e Desenvolvimento de Sistemas (cursando, previsão dez/2028)
-- Técnico em Eletromecânica (concluído em dez/2021)
-- Cursos na Udemy: Analista de Suporte N1, Tecnologia da Informação, Algoritmos e Lógica de Programação, Gestão e Administração
+- Cursos na Udemy: Analista de Suporte N1, Tecnologia da Informação, Algoritmos e Lógica de Programação
 
 ## 📂 Projetos em destaque
 
