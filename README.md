@@ -1,8 +1,8 @@
 # Olá, eu sou Hudson Diego 👋
 
-**TI | Suporte | IA | Projetos**
+**Suporte de TI | Redes | IA | Projetos**
 
-Técnico de Suporte Júnior, cursando Análise e Desenvolvimento de Sistemas. Foco em diagnosticar, resolver e documentar, com atendimento claro e organizado.
+Técnico de Suporte Júnior, cursando Análise e Desenvolvimento de Sistemas. Atuo com diagnóstico, resolução e documentação de problemas, com base em redes e atendimento claro e organizado. Também crio projetos com apoio de IA, como aplicações web e um jogo de navegador.
 
 ## 🛠️ Conhecimentos
 
@@ -28,6 +28,7 @@ Técnico de Suporte Júnior, cursando Análise e Desenvolvimento de Sistemas. Fo
 | [SupabasePing](https://github.com/diegorezz/SupabasePing) | Automação agendada com GitHub Actions |
 | [Guia do Jovem Investidor](https://github.com/diegorezz/guia-de-estudos-jovem-investidor) | Estudo guiado com IA generativa (NotebookLM) |
 | [IMUTÁVEL Studio](https://github.com/diegorezz/App-imutavel-studio-completo) | Aplicação de criação de vídeos com IA |
+| [Ilha FPS](https://github.com/diegorezz/ilha-fps) | Jogo FPS em three.js para navegador, feito com apoio de IA ([jogar](https://diegorezz.github.io/ilha-fps/)) |
 
 ## 📫 Contato
 
