@@ -1,6 +1,6 @@
 # Olá, eu sou Hudson Diego 👋
 
-**Suporte de TI | Redes | Infraestrutura**
+**TI | Suporte | IA | Projetos**
 
 Técnico de Suporte Júnior, cursando Análise e Desenvolvimento de Sistemas. Foco em diagnosticar, resolver e documentar, com atendimento claro e organizado.
 
